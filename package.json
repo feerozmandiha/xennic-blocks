@@ -1,0 +1,17 @@
+{
+  "name": "xennic-blocks",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "wp-scripts start",
+    "build": "wp-scripts build"
+  },
+  "keywords": [],
+  "author": "Xennic Team",
+  "license": "LGPL-2.1-or-later",
+  "description": "Custom Gutenberg Blocks for Xennic",
+  "devDependencies": {
+    "@wordpress/scripts": "^30.21.0",
+    "sass": "^1.90.0"
+  }
+}

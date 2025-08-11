@@ -1,0 +1,25 @@
+{
+  "apiVersion": 2,
+  "name": "xennic/text",
+  "title": "Xennic Text",
+  "category": "xennic-blocks",
+  "icon": "editor-paragraph",
+  "description": "A simple text block for custom content.",
+  "keywords": ["text", "paragraph", "xennic"],
+  "version": "1.0.0",
+  "textdomain": "xennic-blocks",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./editor.scss",
+  "style": "file:./style.scss",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "content": {
+      "type": "string",
+      "source": "html",
+      "selector": "p",
+      "default": "Hello Xennic Blocks!"
+    }
+  }
+}
